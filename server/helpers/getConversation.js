@@ -1,5 +1,5 @@
-const { ConversationModel } = require("../models/ConversationModel")
 
+const { ConversationModel } = require("../models/ConversationModel")
 const getConversation = async(currentUserId)=>{
     if(currentUserId){
         const currentUserConversation = await ConversationModel.find({
